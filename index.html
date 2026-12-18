@@ -1,0 +1,255 @@
+
+
+<!DOCTYPE html>
+
+<html lang="de">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#090d18">
+
+<title>AZUBI MASTER AI – Dein smarter Prüfungstrainer</title>
+
+<style>
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{font-family:Inter,Arial,sans-serif;background:#090d18;color:#f5f7ff;line-height:1.6}
+
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #20283a}
+
+.logo{font-size:20px;font-weight:800;letter-spacing:-.7px}
+
+.logo span{color:#7c8cff}
+
+nav a{color:#aab4ca;text-decoration:none;margin-left:20px;font-size:13px}
+
+.hero{padding:85px 7% 65px;max-width:1100px;margin:auto}
+
+.tag{display:inline-block;border:1px solid #39466b;color:#9eafff;padding:7px 13px;border-radius:30px;font-size:12px;margin-bottom:25px}
+
+h1{font-size:clamp(38px,8vw,68px);line-height:1.08;letter-spacing:-2px;max-width:750px}
+
+h1 span{color:#8999ff}
+
+.hero p{color:#aab4ca;font-size:17px;max-width:570px;margin:25px 0}
+
+.btn{display:inline-block;background:#7789ff;color:white;padding:14px 23px;border:0;border-radius:10px;font-weight:700;text-decoration:none;cursor:pointer}
+
+.btn:hover{background:#6174ed}
+
+.secondary{background:#1b2438;margin-left:8px}
+
+.section{padding:65px 7%;max-width:1100px;margin:auto}
+
+.section h2{font-size:30px;margin-bottom:12px}
+
+.sub{color:#9eabc1;margin-bottom:30px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:17px}
+
+.card{background:#111a2b;border:1px solid #253149;padding:24px;border-radius:16px}
+
+.card .icon{font-size:28px;margin-bottom:12px}
+
+.card h3{margin-bottom:8px}
+
+.card p{color:#aab4ca;font-size:14px}
+
+.demo{background:#111a2b;border:1px solid #344365;border-radius:18px;padding:25px;max-width:650px}
+
+.demo label{display:block;color:#aab4ca;margin:15px 0 7px;font-size:14px}
+
+select,input{width:100%;padding:13px;background:#090f1d;border:1px solid #35415a;border-radius:9px;color:white;font-size:15px}
+
+.result{display:none;margin-top:18px;padding:17px;background:#1a2740;border-radius:10px;color:#cbd5ff}
+
+footer{padding:35px 7%;border-top:1px solid #20283a;color:#8490a8;text-align:center;font-size:12px}
+
+@media(max-width:600px){nav{display:none}.hero{padding-top:60px}.secondary{margin:12px 0 0}}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">AZUBI <span>MASTER AI</span></div>
+
+<nav>
+
+<a href="#vorteile">Vorteile</a>
+
+<a href="#trainer">Prüfungstrainer</a>
+
+<a href="#kontakt">Kontakt</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<div class="tag">✦ DIE ZUKUNFT DER AUSBILDUNG</div>
+
+<h1>Deine Prüfung.<br>Dein Erfolg.<br><span>Dein KI-Coach.</span></h1>
+
+<p>Bereite dich intelligenter auf deine Ausbildung vor. Trainiere Prüfungssituationen, entdecke deine Schwächen und lerne in deinem eigenen Tempo.</p>
+
+<a class="btn" href="#trainer">Prüfungstrainer entdecken →</a>
+
+<a class="btn secondary" href="#vorteile">Mehr erfahren</a>
+
+</section>
+
+<section class="section" id="vorteile">
+
+<h2>Schluss mit planlosem Lernen.</h2>
+
+<p class="sub">Dein digitaler Lernbegleiter für eine bessere Prüfungsvorbereitung.</p>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">🧠</div>
+
+<h3>Intelligentes Lernen</h3>
+
+<p>Strukturiere deine Lernzeit und konzentriere dich auf wichtige Themen.</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">🎯</div>
+
+<h3>Prüfungssimulation</h3>
+
+<p>Übe typische Prüfungssituationen und verbessere deine Antworten.</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">📈</div>
+
+<h3>Dein Fortschritt</h3>
+
+<p>Erkenne deine Stärken und finde heraus, wo du noch üben solltest.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="trainer">
+
+<h2>Dein Prüfungstrainer</h2>
+
+<p class="sub">Wähle deinen Ausbildungsberuf und entdecke unseren ersten Prototyp.</p>
+
+<div class="demo">
+
+<h3>Starte deine Lernreise</h3>
+
+<label for="beruf">Dein Ausbildungsberuf</label>
+
+<select id="beruf">
+
+<option>Kaufmann / Kauffrau für Büromanagement</option>
+
+<option>Kfz-Mechatroniker/in</option>
+
+<option>Verkäufer/in</option>
+
+<option>Fachinformatiker/in</option>
+
+<option>Industriekaufmann / Industriekauffrau</option>
+
+<option>Anderer Ausbildungsberuf</option>
+
+</select>
+
+<label for="thema">Was möchtest du trainieren?</label>
+
+<select id="thema">
+
+<option>Mündliche Prüfung</option>
+
+<option>Fachwissen</option>
+
+<option>Wirtschaft und Sozialkunde</option>
+
+<option>Allgemeine Prüfungsvorbereitung</option>
+
+</select>
+
+<br><br>
+
+<button class="btn" onclick="startTraining()">Training vorbereiten →</button>
+
+<div class="result" id="result">
+
+<strong>Dein Trainingsprofil ist vorbereitet!</strong>
+
+<p id="selection"></p>
+
+<p>Dies ist aktuell eine Demo. Die persönliche KI-Prüfungssimulation wird in einer späteren Entwicklungsphase integriert.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="kontakt">
+
+<h2>Du möchtest dabei sein?</h2>
+
+<p class="sub">Wir entwickeln AZUBI MASTER AI gerade. Hilf uns herauszufinden, welche Funktionen Auszubildende wirklich brauchen.</p>
+
+<a class="btn" href="mailto:kontakt@example.com?subject=Interesse%20an%20AZUBI%20MASTER%20AI">Interesse anmelden</a>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© 2026 AZUBI MASTER AI · Ein unabhängiges Produktkonzept.</p>
+
+<p>Prototyp – noch kein offizieller Prüfungsanbieter.</p>
+
+</footer>
+
+<script>
+
+function startTraining(){
+
+const beruf=document.getElementById('beruf').value;
+
+const thema=document.getElementById('thema').value;
+
+document.getElementById('selection').textContent=
+
+"Ausbildungsberuf: "+beruf+" | Lernbereich: "+thema;
+
+document.getElementById('result').style.display='block';
+
+}
+
+</script>
+
+</body>
+
+</html>
